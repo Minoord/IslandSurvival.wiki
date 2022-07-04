@@ -10,4 +10,8 @@ public class Enemy | The name of the Class is always in English and begins with 
 public class EnemyShip | Use PascalCasing for Class names that consist of several words.
 public class EnemyShip | A Class is always an 'object'. Examples are "Weapon", "Table", "TargetFollower".
 
-###### Variables
+###### Variables:
+Code | Conventie
+:-----------|:------------
+private int _speed | Variable names are always in English and start with an underscore, followed by a lowercase.
+
