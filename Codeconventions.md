@@ -3,7 +3,11 @@ On this page you will find our code convention. Which dictates the style in whic
 # Codeconventions
 Naming
 
-Classes:
+###### Classes:
 Code | Conventie
 :-----------|:------------
 public class Enemy | The name of the Class is always in English and begins with a Capital letter.
+public class EnemyShip | Use PascalCasing for Class names that consist of several words.
+public class EnemyShip | A Class is always an 'object'. Examples are "Weapon", "Table", "TargetFollower".
+
+###### Variables
