@@ -75,4 +75,17 @@ for (int i = 0; i < l; i++)
 	if (distanceToPlayer <= distanceThreshold) enemy.Attack();
 }
 ```
+## if() statements
+```c#
+if(condition) statements;
 
+if(condition)
+     longStatements;
+
+else if(condition) statements;
+
+else if(condition)
+     longStatements;
+
+else statements;
+```
