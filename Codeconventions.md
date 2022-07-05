@@ -28,3 +28,12 @@ Attack(); | Method names are always a verb: Attack, Shoot, Walk, Sprint, etc.
 ###### Enums:
 Code | Conventie
 :-----------|:------------
+public enum DamageTypes | Enum names are always in English and start with a Capital letter.
+public enum DamageTypes | Use PascalCasing for Enum names that consist of multiple words.
+public enum EnemyIds | Enum names always indicate a collection. DamageTypes, EnvironmentIds, EnemyIds, etc.
+
+###### Namespaces:
+Code | Conventie
+:-----------|:------------
+namespace Enemy | Namespace names are always in English and start with a Capital letter.
+namespace Enemy | Use PascalCasing for namepsace names that consist of multiple words.
