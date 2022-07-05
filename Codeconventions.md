@@ -58,6 +58,6 @@ public void myMethod(){
 #### Use of var
 Use 'var' instead of a type for method variables. 
 ```c#
-var name = "name"
+var name = "name";
 var damage = 50f;
 ```
