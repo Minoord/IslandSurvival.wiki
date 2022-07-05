@@ -66,7 +66,7 @@ Use local variables to reference long object statements.
 ```c#
 var distanceThreshold = 5f;
 var playerPosition = gameObject.transform.position;
-int l = enemies.Count;
+var l = enemies.Count;
 for (int i = 0; i < l; i++)
 {
         var enemy = enemies[i];
