@@ -61,3 +61,18 @@ Use 'var' instead of a type for method variables.
 var name = "name";
 var damage = 50f;
 ```
+#### Use references
+Use local variables to reference long object statements.
+```c#
+var distanceThreshold = 5f;
+var playerPosition = gameObject.transform.position;
+int l = enemies.Count;
+for (int i = 0; i < l; i++)
+{
+        var enemy = enemies[i];
+        var enemyPosition = enemy.transform.position;
+        var distanceToPlayer = Vector3.Distance(playerPosition, enemyPosition);
+	if (distanceToPlayer <= distanceThreshold) enemy.Attack();
+}
+```
+
