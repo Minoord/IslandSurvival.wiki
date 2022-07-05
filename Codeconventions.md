@@ -37,3 +37,8 @@ Code | Conventie
 :-----------|:------------
 namespace Enemy | Namespace names are always in English and start with a Capital letter.
 namespace Enemy | Use PascalCasing for namepsace names that consist of multiple words.
+
+###### BaseClasses:
+Code | Conventie
+:-----------|:------------
+public class Enemy | The name of a baseclass always represents a 'baseObject', such as "weapon, ability, menu, etc.
