@@ -14,4 +14,17 @@ public class EnemyShip | A Class is always an 'object'. Examples are "Weapon", "
 Code | Conventie
 :-----------|:------------
 private int _speed | Variable names are always in English and start with an underscore, followed by a lowercase.
+private int _scrollSpeed | Use camelCasing for variables that consist of multiple words.
+[SerializeField] private int scrollSpeed | Private Serialized Fields don't use an underscore.
+public int Speed { get } = 5; | Properties (getters/setters) start with a Capital letter.
 
+###### Functions / methods:
+Code | Conventie
+:-----------|:------------
+Run(); | Method names are always in English and start with a Capital letter.
+RunFast(); | Use PascalCasing for method names that consist of multiple words.
+Shoot(); | Method names are always a verb: Shoot, Drive, Walk, Run, FollowTarget, etc.
+
+###### Enums:
+Code | Conventie
+:-----------|:------------
