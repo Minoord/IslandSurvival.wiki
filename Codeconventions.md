@@ -42,3 +42,22 @@ namespace Enemy | Use PascalCasing for namepsace names that consist of multiple 
 Code | Conventie
 :-----------|:------------
 public class Enemy | The name of a baseclass always represents a 'baseObject', such as "weapon, ability, menu, etc.
+
+## Variable Decleration
+#### Placing
+Declare method variables at the start of your code block. 
+```c#
+public void myMethod(){
+	var variable1;     	// beginning of method block
+	if (condition){
+    		var variable2; 	// beginning of "if" block
+    		...
+	}
+}
+```
+#### Use of var
+Use 'var' instead of a type for method variables. 
+```c#
+var name = "name"
+var damage = 50f;
+```
