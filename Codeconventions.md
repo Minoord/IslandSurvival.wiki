@@ -1,6 +1,6 @@
 On this page you will find our code convention. Which dictates the style in which we will code the game.
 
-# Codeconventions
+# Code Conventions
 Naming
 
 ###### Classes:
