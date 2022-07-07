@@ -115,3 +115,8 @@ public void Shoot(GameObject target, Bullet newBullet)
 }
 ```
 ### DRY - Don't Repeat Yourself
+Prevent repeating code whenever possible. This prevents having to apply the same change in multiple places when expanding functionality in your code.
+// Insert DRY example here
+
+### Everything is private by default
+When you need to grant access to a variable to other classes, use getters & setters. Only make public Methods when you are absolutely sure other classes should be allowed access to this class.
