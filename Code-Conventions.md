@@ -72,7 +72,8 @@ for (int i = 0; i < l; i++)
         var enemy = enemies[i];
         var enemyPosition = enemy.transform.position;
         var distanceToPlayer = Vector3.Distance(playerPosition, enemyPosition);
-	if (distanceToPlayer <= distanceThreshold) enemy.Attack();
+        var isInRange = distanceToPlayer <= distanceThreshold;
+	if (isInRange) enemy.Attack();
 }
 ```
 ## if() statements
@@ -91,11 +92,26 @@ else statements;
 ```
 ## for() statements
 ```cs
-int l = enemies.Count;
-for (int i = 0; i < l; i++)
+for (int i = 0; i < enemies.Count; i++)
 {
      statements;
 }
 ```
 ###### Tip:
 Create a local variable of the collection you want to loop over. This prevents the application constantly recalculating the length to the memory. Which increases performance.
+```cs
+int l = enemies.Count;
+for (int i = 0; i < l; i++)
+{
+     statements;
+}
+```
+###### Tip #2:
+Create a local variable of the collection you want to loop over. This prevents the application constantly recalculating the length to the memory. Which increases performance.
+```cs
+int l = enemies.Count;
+for (int i = 0; i < l; i++)
+{
+     if (enemies[i].health == 0) enemies[i].Die();
+}
+```
