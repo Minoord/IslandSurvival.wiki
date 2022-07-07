@@ -116,6 +116,7 @@ public void Shoot(GameObject target, Bullet newBullet)
 ```
 ### DRY - Don't Repeat Yourself
 Prevent repeating code whenever possible. This prevents having to apply the same change in multiple places when expanding functionality in your code.
+<br>
 // Insert DRY example here
 
 ### Everything is private by default
