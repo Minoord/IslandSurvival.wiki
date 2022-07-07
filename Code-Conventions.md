@@ -89,3 +89,13 @@ else if(condition)
 
 else statements;
 ```
+## for() statements
+```cs
+int l = enemies.Count;
+for (int i = 0; i < l; i++)
+{
+     statements;
+}
+```
+###### Tip:
+Create a local variable of the collection you want to loop over. This prevents the application constantly recalculating the length to the memory. Which increases performance.
