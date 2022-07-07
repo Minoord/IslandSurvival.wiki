@@ -106,3 +106,12 @@ for (int i = 0; i < l; i++)
      statements;
 }
 ```
+# General Best Practises
+Use prefixes in your variable names, such as "currentPlayer", "targetEnemy", "newObject", etc.
+```css
+public void Shoot(GameObject target, Bullet newBullet)
+{
+     // fire newBullet at target
+}
+```
+### DRY - Don't Repeat Yourself
