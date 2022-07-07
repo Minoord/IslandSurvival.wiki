@@ -91,7 +91,7 @@ else if(condition)
 else statements;
 ```
 ## for() statements
-```cs
+```c#
 for (int i = 0; i < enemies.Count; i++)
 {
      statements;
@@ -99,7 +99,7 @@ for (int i = 0; i < enemies.Count; i++)
 ```
 ###### Tip:
 Create a local variable of the collection you want to loop over. This prevents the application constantly recalculating the length to the memory. Which increases performance.
-```cs
+```c#
 int l = enemies.Count;
 for (int i = 0; i < l; i++)
 {
@@ -108,7 +108,7 @@ for (int i = 0; i < l; i++)
 ```
 # General Best Practises
 Use prefixes in your variable names, such as "currentPlayer", "targetEnemy", "newObject", etc.
-```css
+```c#
 public void Shoot(GameObject target, Bullet newBullet)
 {
      // fire newBullet at target
