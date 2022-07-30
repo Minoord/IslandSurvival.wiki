@@ -30,7 +30,7 @@ Pull Request Review Points:
 ### Commits
 Commit regularly as this creates active backups of your work and allows version control to do its job even better. However, be careful when working on the same branch with multiple people as you want to prevent having to constantly merge your work with that of your partner.
 <br><br>
-Commit messages should always answer the question "what did I just do" or "what does this code add?"
+Commit messages should always answer the question "what did I just make?" or "what does this code add?"
 ###### Commit Message example
     "Created base for jump mechanic"
     "Added double jump"
