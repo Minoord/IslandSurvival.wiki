@@ -21,4 +21,8 @@ Workflow rules:
 Every branch should have an accompanying pull request, the sooner after creation of the branch this pull request is made, the better. This allows others to review the progress on a feature as well as actively review the current state of said feature branches.
 <br><br>
 Merging to the develop or main branches is only possible with the approval of the product owner or one of the Git Masters. This is because the develop and main branches are protected.
-
+<br><br>
+Pull Request Review Points:
+* Code Convention
+* Code Structure
+* Definition of Done
