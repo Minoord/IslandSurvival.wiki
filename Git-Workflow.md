@@ -16,3 +16,9 @@ Each User Story only has one accompanying feature branch. Any exceptions to this
 Workflow rules:
 * Feature branches are deleted after they are merged and are marked as completed at the end of a sprint.
 * DO NOT merge feature branches into other feature branches. This can and will cause major merge issues.
+
+### Pull Requests
+Every branch should have an accompanying pull request, the sooner after creation of the branch this pull request is made, the better. This allows others to review the progress on a feature as well as actively review the current state of said feature branches.
+<br><br>
+Merging to the develop or main branches is only possible with the approval of the product owner or one of the Git Masters. This is because the develop and main branches are protected.
+
