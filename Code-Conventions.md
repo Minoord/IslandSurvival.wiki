@@ -121,3 +121,20 @@ Prevent repeating code whenever possible. This prevents having to apply the same
 
 ### Everything is private by default
 When you need to grant access to a variable to other classes, use getters & setters. Only make public Methods when you are absolutely sure other classes should be allowed access to this class.
+
+### Single Responsibility Principle
+Every class only has 1 responsibility.
+<br>
+// Insert example code for SRP.
+
+### Code Readability
+Code Readability is a big priority. The intention of your code needs to become clear as soon as possible. Examples of this are ordening chunks of code into methods with clear names that describe what the chunck of code does, or introducing a variable instead of constantly repeating long lines of code.
+
+### Configurable Code
+Make sure that you consider the Unity Editor when writing your code. What variables should be accessible, what methods should be callable? Etc. This increases code reusability.
+
+### Open Closed Principle
+When writing your code, try to make your code 'open' for later extensions, but closed to any direct adjustments. Meaning that to extend the code, you should not have to edit existing code.
+
+### If() Statements
+If statements should only really be used to check a true/false statement, not to switch behaviour. Try to prevent code smell!
